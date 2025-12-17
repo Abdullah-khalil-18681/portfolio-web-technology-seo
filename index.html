@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+
+  <!-- Required for responsiveness -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- SEO -->
+  <title>Abdullah Khalil - Portfolio</title>
+  <meta name="description" content="Portfolio of Abdullah Khalil — developer focused on building accessible and semantic web experiences.">
+  <link rel="canonical" href="https://yourportfolio.com/">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Abdullah Khalil - Portfolio">
+  <meta property="og:description" content="Explore the web development and design projects of Abdullah Khalil.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://yourportfolio.com/">
+  <meta property="og:image" content="https://yourportfolio.com/og_image.jpg">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Abdullah Khalil - Portfolio">
+  <meta name="twitter:description" content="Explore the web development and design projects of Abdullah Khalil.">
+  <meta name="twitter:image" content="https://yourportfolio.com/twitter_image.jpg">
+
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Abdullah Khalil",
+    "url": "https://yourportfolio.com",
+    "jobTitle": "Web Developer & Student",
+    "description": "Portfolio showcasing accessible and semantic web projects by Abdullah Khalil.",
+    "sameAs": [
+      "https://github.com/Abdullah-khalil-18681"
+    ]
+  }
+  </script>
+
+  <!-- Slick Carousel CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick-theme.css">
+
+  <!-- Main CSS -->
+  <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+
+  <header id="home">
+    <nav aria-label="Primary Navigation">
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#project-slider">Project Highlights</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li>
+          <a href="https://github.com/Abdullah-khalil-18681"
+             target="_blank" rel="noopener">
+             GitHub
+          </a>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <section class="hero-content">
+
+
+
+
+
+      <img src="img1.jpg"
+           alt="Professional headshot of Abdullah Khalil smiling"
+           class="profile-img"
+           fetchpriority="high">
+      <h1>Hi, I'm Abdullah.</h1>
+      <p>Student | Developer | Designer focused on building accessible and semantic web experiences.</p>
+    </section>
+
+    <section id="about" class="content-section">
+      <h2>About Me</h2>
+      <p>
+        I am a passionate computer science student at Lahore Garrison University (5th semester) with a strong foundation in HTML5, CSS3, and JavaScript.
+        I believe in creating websites that are not only functional and aesthetic but also adhere to web standards and accessibility guidelines.
+      </p>
+
+      <aside class="quick-links" aria-label="Quick links">
+        <h3>Quick Links</h3>
+        <p>
+          Check out my <a href="#projects">latest work</a> or <a href="mailto:muhammadabdullah18681@gmail.com">get in touch</a>.
+        </p>
+      </aside>
+    </section>
+
+    <section id="skills" class="content-section">
+      <h2>Core Skills</h2>
+      <div class="skills-grid">
+        <div class="skill-category">
+          <h3>Technical Stack</h3>
+          <ul>
+            <li>HTML5 &amp; Semantic Markup</li>
+            <li>CSS3 (Flexbox, Grid)</li>
+            <li>JavaScript (ES6+)</li>
+            <li>VS Code &amp; Git</li>
+          </ul>
+        </div>
+        <div class="skill-category">
+          <h3>Concepts &amp; Tools</h3>
+          <ol>
+            <li>Web Accessibility (ARIA, Alt Text)</li>
+            <li>W3C HTML Validation</li>
+            <li>Responsive Design</li>
+            <li>Live Server Development</li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="content-section">
+      <h2>Projects Delivered</h2>
+
+      <div class="project-item">
+        <h3>iCoder</h3>
+        <p>
+          A simple HTML document demonstrating basic structure and elements. Includes sign-up and login pages that allow users to register or log in to access content.
+        </p>
+      </div>
+
+      <div class="project-item">
+        <h3>Bootstrap Webpage Clone</h3>
+        <p>
+          Custom-built clone of the Bootstrap front-end framework. It replicates core components, grid system, and responsive design utilities of Bootstrap,
+          created entirely from scratch using HTML, CSS, and JavaScript.
+        </p>
+      </div>
+
+    </section>
+
+  </main>
+
+  <footer id="contact">
+    <h2>Let's Connect</h2>
+    <p>I'm currently looking for new opportunities. Feel free to reach out!</p>
+    <p class="contact-info">
+      Email: <a href="mailto:muhammadabdullah18681@gmail.com">muhammadabdullah18681@gmail.com</a>
+    </p>
+    <p class="copyright">
+      &copy; <span id="year"></span> Muhammad Abdullah
+    </p>
+  </footer>
+
+  <script>
+    // Auto update year
+    const yearSpan = document.getElementById('year');
+    if (yearSpan) {
+      yearSpan.textContent = new Date().getFullYear();
+    }
+  </script>
+
+</body>
+</html>
